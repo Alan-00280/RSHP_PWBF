@@ -1,0 +1,62 @@
+a {
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: smaller;
+    font-weight: 100;
+}
+
+body {
+    height: fit-content;
+    margin: 0 auto;
+    width: 90%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.425);
+    border-radius: 10px 10px 0 0;
+    font-family: sans-serif;
+}
+
+.function-card {
+    background-color: rgb(0, 0, 182);
+    padding: 15px;
+    display: inline-block;
+}
+
+section.main {
+    padding: 35px;
+    height: 80vh;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+table, th, td {
+    border: 1px solid black;
+  }
+th, td {
+    padding: 8px;
+    text-align: left;
+  }
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 85px;
+    font-size: 0.75rem;
+    background-color: rgb(83, 83, 83);
+    color:white;
+    padding-block-end: 75px;
+    padding-block-start: 20px;
+}
+hr {
+    margin: 0;
+}
+.information {
+    width: 300px;
+}
+.information > span {
+    display: block;
+}
+.information .title {
+    margin-block-end: 15px;
+}

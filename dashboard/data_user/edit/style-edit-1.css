@@ -1,0 +1,131 @@
+body {
+    height: fit-content;
+    margin: 0 auto;
+    width: 90%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.425);
+    border-radius: 10px 10px 0 0;
+    font-family: sans-serif;
+}
+.nav-header {
+    color: white;
+    margin: 0;
+}
+.nav-bar-list li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.nav-bar-list li > a {
+    padding: 25px;
+}
+.nav-bar-list div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+section.main {
+    padding: 35px;
+    height: 80vh;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    width: 85%;
+    margin: auto;
+    margin-block: 20px;
+}
+
+form h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #333;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"]{
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+form .select-wrap {
+    margin-block-end: 5px;
+}
+
+form .btn-submit, .btn-submit {
+  width: fit-content;
+  padding-inline: 75px;
+  padding-block: 5px;
+  background: rgb(0, 0, 182);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+form .btn-submit:hover, .btn-submit:hover {
+  background: rgb(0, 0, 120);
+}
+
+form div {
+    display: flex;
+    width: 85%;
+    justify-content: space-between;
+    margin: auto;
+}
+
+form div .btn-delete {
+    background-color: rgb(255, 0, 0);
+    border-radius: 6px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding-inline: 30px;
+    padding-block: 5px;
+    width: fit-content;
+    transition: all 0.5s ease;
+}
+form div .btn-delete:hover {
+    background-color: rgb(141, 0, 0);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 85px;
+    font-size: 0.75rem;
+    background-color: rgb(83, 83, 83);
+    color:white;
+    padding-block-end: 75px;
+    padding-block-start: 20px;
+}
+hr {
+    margin: 0;
+}
+.information {
+    width: 300px;
+}
+.information > span {
+    display: block;
+}
+.information .title {
+    margin-block-end: 15px;
+}
